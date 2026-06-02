@@ -1,0 +1,34 @@
+{
+  "name": "chromium-compatible",
+  "version": "0.1.0",
+  "description": "Diagnostics and opt-in compatibility bridge for the Codex Chrome extension on Chromium-family browsers.",
+  "author": {
+    "name": "JasonHe"
+  },
+  "homepage": "https://github.com/JasonHe/chromium-compatible",
+  "repository": "https://github.com/JasonHe/chromium-compatible",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "chrome-extension",
+    "chromium",
+    "brave",
+    "edge",
+    "native-messaging"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chromium Compatible",
+    "shortDescription": "Use the Codex browser extension with Brave, Edge, Chromium, and Vivaldi.",
+    "longDescription": "Chromium Compatible provides local diagnostics and explicit repair commands for Chromium-family browser profiles without patching Codex.app or the bundled Chrome plugin.",
+    "developerName": "JasonHe",
+    "category": "Productivity",
+    "capabilities": ["Diagnostics", "Local scripts", "Repair"],
+    "websiteURL": "https://github.com/JasonHe/chromium-compatible",
+    "defaultPrompt": [
+      "Check my Codex extension status in Brave.",
+      "Create a Chromium compatibility bridge.",
+      "Remove the Codex Chromium bridge."
+    ]
+  }
+}

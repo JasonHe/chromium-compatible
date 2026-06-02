@@ -1,0 +1,20 @@
+{
+  "name": "chromium-compatible",
+  "interface": {
+    "displayName": "Chromium Compatible"
+  },
+  "plugins": [
+    {
+      "name": "chromium-compatible",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chromium-compatible"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
